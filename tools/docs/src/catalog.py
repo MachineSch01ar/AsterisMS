@@ -312,7 +312,7 @@ class Catalog:
         if path == Path("README.md"):
             # Keep the workflow link, without embedding a live GitHub badge in the book.
             badge = f"{REPOSITORY}/actions/workflows/documentation.yml/badge.svg?branch=main&event=push"
-            content = content.replace(f"![Documentation]({badge})", "Documentation")
+            content = content.replace(f"![Documentation]({badge})", "Build status")
         if path.parts[0] == "templates":
             title, _, rest = content.partition("\n")
             content = (

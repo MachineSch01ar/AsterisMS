@@ -185,7 +185,7 @@ class Books(unittest.TestCase):
         append(self.root, "README.md", f"\n[![Documentation]({badge})]({workflow})\n")
         site = build(Catalog(self.root))
         page = (site / "index.html").read_text()
-        self.assertIn(f'href="{workflow}">Documentation</a>', page)
+        self.assertIn(f'href="{workflow}">Build status</a>', page)
         self.assertNotIn("badge.svg", page)
 
     def test_project_lifecycle(self):
