@@ -1,5 +1,7 @@
 # AsterisMS
 
+**[Read the book online](https://machinesch01ar.github.io/AsterisMS/)** · [![Documentation](https://github.com/MachineSch01ar/AsterisMS/actions/workflows/documentation.yml/badge.svg?branch=main&event=push)](https://github.com/MachineSch01ar/AsterisMS/actions/workflows/documentation.yml)
+
 An open research workspace for studying multiple sclerosis (MS) with artificial intelligence, computer science and related disciplines.
 
 Each investigation starts with a question. It might lead to a review, a computational study, a tool or a decision to stop. The project keeps the evidence and instructions needed to check its conclusions.
