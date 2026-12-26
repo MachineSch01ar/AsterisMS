@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec uv run --locked --project "$here" --python 3.12 python "$here/src/cli.py" "$(basename "$0")" "$@"

@@ -1,0 +1,31 @@
+# Keep restricted data outside this checkout.
+_local/
+runs/
+/data/
+/projects/*/data/
+checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Common research environments, caches and interactive histories
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+
+# Additional guard against inadvertently staging medical image files
+*.[dD][cC][mM]
+*.[nN][iI][iI]
+*.[nN][iI][iI].gz
+
+# Rebuildable documentation, including the local mdBook binary
+/.build/

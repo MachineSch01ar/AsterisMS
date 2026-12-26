@@ -1,0 +1,30 @@
+[book]
+title = "AsterisMS"
+description = "Open research on multiple sclerosis, artificial intelligence and computer science"
+language = "en"
+src = "src"
+
+[build]
+create-missing = false
+use-default-preprocessors = false
+
+# Keep directory landing pages. File inclusion is deliberately disabled.
+[preprocessor.index]
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+no-section-label = true
+sidebar-header-nav = true
+mathjax-support = true
+additional-css = ["asterisms.css"]
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.playground]
+runnable = false
+
+[output.html.search]
+enable = true

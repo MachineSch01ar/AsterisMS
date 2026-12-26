@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use AsterisMS, cite this repository and the specific revision you used. Cite the original studies and datasets separately."
+title: AsterisMS
+authors:
+  - name: MachineSch01ar
+    website: https://github.com/MachineSch01ar
+repository-code: https://github.com/MachineSch01ar/AsterisMS
+url: https://machinesch01ar.github.io/AsterisMS/
+license:
+  - Apache-2.0
+  - CC-BY-4.0
